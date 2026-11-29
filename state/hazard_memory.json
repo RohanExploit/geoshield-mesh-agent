@@ -1,30 +1,14 @@
 {
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
-    "Satara (Koyna Basin)": 0.8,
-    "Mumbai Coastal": 1.9,
-    "Kolhapur (Panchganga)": 3.3,
-    "Ratnagiri Konkan": 3.6,
-    "Pune (Mutha Basin)": 2.0,
-    "Sangli (Krishna Basin)": 2.3
+    "Satara (Koyna Basin)": 2.2,
+    "Mumbai Coastal": 2.9,
+    "Kolhapur (Panchganga)": 4.0,
+    "Ratnagiri Konkan": 4.1,
+    "Pune (Mutha Basin)": 3.1,
+    "Sangli (Krishna Basin)": 3.1
   },
   "seen_quake_ids": [
-    "us6000udeq",
-    "us6000udef",
-    "pr71539968",
-    "us6000ude6",
-    "us6000ude3",
-    "pr71539943",
-    "pr71539933",
-    "us6000uddj",
-    "aka2026xidkjs",
-    "pr2026329000",
-    "us6000udd8",
-    "aka2026xhztij",
-    "aka2026xhzecn",
-    "aka2026xhxvxj",
-    "aka2026xhuxyw",
-    "us6000udcc",
     "us6000udci",
     "aka2026xjtpuu",
     "nc75469351",
@@ -208,16 +192,25 @@
     "us6000uea9",
     "us6000uea3",
     "pr71540328",
-    "aka2026xpirru"
+    "aka2026xpirru",
+    "nc75471581",
+    "pr2026333000",
+    "us6000ued7",
+    "tx2026xnbtiv",
+    "us6000uecw",
+    "uu80166726",
+    "pr71540368",
+    "us6000ueci",
+    "aka2026xqpbex",
+    "ci41582824",
+    "us6000uec7",
+    "us6000uebx",
+    "aka2026xqkqyr",
+    "us6000uebr",
+    "aka2026xqcfnk",
+    "aka2026xpjshj"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-11-17T15:32:01.237643+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 5.3,
-      "new_quakes_detected": 28,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Telemetry Status:** Kolhapur, Pune, and Sangli basins remain within nominal operational parameters. Risk indices (3.7\u20135.3) are stable with no significant meteoro"
-    },
     {
       "timestamp_utc": "2026-11-18T00:34:52.403890+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 3.8,
       "new_quakes_detected": 12,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Ratnagiri, Kolhapur, and Sangli report stable conditions. Risk metrics remain below critical thresholds, with composite risk scores ranging"
+    },
+    {
+      "timestamp_utc": "2026-11-29T23:43:26.455343+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 5.2,
+      "new_quakes_detected": 16,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Kolhapur, Pune, and Ratnagiri regions remain in GREEN NOMINAL status. Cumulative 48h rainfall is consistent at 12.4mm, with soil saturation"
     }
   ],
-  "total_sweeps": 38,
-  "last_sweep_utc": "2026-11-29T15:06:45.797697+00:00"
+  "total_sweeps": 39,
+  "last_sweep_utc": "2026-11-29T23:43:26.455343+00:00"
 }
