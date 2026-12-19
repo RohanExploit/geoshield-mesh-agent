@@ -2,22 +2,13 @@
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
     "Satara (Koyna Basin)": 0.1,
-    "Mumbai Coastal": 1.8,
+    "Mumbai Coastal": 1.9,
     "Kolhapur (Panchganga)": 3.0,
-    "Ratnagiri Konkan": 4.0,
-    "Pune (Mutha Basin)": 0.3,
-    "Sangli (Krishna Basin)": 1.9
+    "Ratnagiri Konkan": 3.8,
+    "Pune (Mutha Basin)": 0.2,
+    "Sangli (Krishna Basin)": 1.8
   },
   "seen_quake_ids": [
-    "aka2026yunyit",
-    "aka2026yumszw",
-    "aka2026yumnvj",
-    "hv75085267",
-    "aka2026yultcr",
-    "aka2026yulqux",
-    "us7000u6eh",
-    "aka2026yuhove",
-    "us7000u6e5",
     "us7000u6e1",
     "us7000u6dw",
     "pr71541618",
@@ -208,16 +199,18 @@
     "aka2026zalarf",
     "aka2026zakizs",
     "us7000u75j",
-    "us7000u75a"
+    "us7000u75a",
+    "tx2026yxrret",
+    "us7000u7b9",
+    "us7000u7b5",
+    "us7000u7b4",
+    "ci41592392",
+    "us7000u7au",
+    "us7000u7aj",
+    "us7000u7ae",
+    "us7000u7ad"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-05T06:09:31.693789+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 4.7,
-      "new_quakes_detected": 33,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Mumbai Coastal, Ratnagiri Konkan, and Kolhapur currently report nominal telemetry data. All regions maintain a GREEN tier status with negli"
-    },
     {
       "timestamp_utc": "2026-12-05T19:54:38.285625+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 3.9,
       "new_quakes_detected": 12,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Sangli) report stable metrics. Composite risk remains within nominal operational thresholds.\n* "
+    },
+    {
+      "timestamp_utc": "2026-12-19T20:54:35.535698+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 3.4,
+      "new_quakes_detected": 9,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Mumbai) report nominal status. Peak rainfall is zero across all zones, and wind speeds remain w"
     }
   ],
-  "total_sweeps": 75,
-  "last_sweep_utc": "2026-12-19T16:33:55.320146+00:00"
+  "total_sweeps": 76,
+  "last_sweep_utc": "2026-12-19T20:54:35.535698+00:00"
 }
