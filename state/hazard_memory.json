@@ -3,22 +3,12 @@
   "region_baselines": {
     "Satara (Koyna Basin)": 0.1,
     "Mumbai Coastal": 1.6,
-    "Kolhapur (Panchganga)": 2.2,
-    "Ratnagiri Konkan": 3.4,
-    "Pune (Mutha Basin)": 0.2,
-    "Sangli (Krishna Basin)": 1.6
+    "Kolhapur (Panchganga)": 2.5,
+    "Ratnagiri Konkan": 3.9,
+    "Pune (Mutha Basin)": 0.3,
+    "Sangli (Krishna Basin)": 1.7
   },
   "seen_quake_ids": [
-    "hv75084752",
-    "aka2026ysoxxw",
-    "aka2026ysofpz",
-    "us7000u66z",
-    "us7000u66t",
-    "pr71541588",
-    "aka2026yskdsy",
-    "us7000u64m",
-    "aka2026ysdpdl",
-    "us7000u64g",
     "aka2026ysbiiu",
     "us7000u642",
     "aka2026yrsvbb",
@@ -208,16 +198,19 @@
     "us7000u72r",
     "us7000u72q",
     "hv74000269",
-    "hv75086302"
+    "hv75086302",
+    "aka2026zaclxt",
+    "us7000u77a",
+    "us7000u775",
+    "us7000u76t",
+    "us7000u76p",
+    "us7000u76d",
+    "us7000u76a",
+    "us7000u75d",
+    "us7000u757",
+    "us7000u75s"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-03T06:19:19.710842+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 3.3,
-      "new_quakes_detected": 40,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Kolhapur, Sangli, and Pune report \"GREEN NOMINAL\" status. All basins show low discharge (max 8.82 m\u00b3/s) and nominal soil saturation.\n*   **"
-    },
     {
       "timestamp_utc": "2026-12-04T07:32:31.204990+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 4.6,
       "new_quakes_detected": 12,
       "summary": "**GeoShield Emergency Briefing**\n\n*   **Top Zone Telemetry:** Ratnagiri Konkan, Kolhapur, and Sangli basins report composite risk deltas between 0.8 and 2.0. All zones are currently at GREEN NOMINAL s"
+    },
+    {
+      "timestamp_utc": "2026-12-19T03:57:22.140743+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 4.7,
+      "new_quakes_detected": 10,
+      "summary": "**GeoShield Emergency Briefing**\n\n*   **Top Zone Telemetry:** Ratnagiri Konkan, Kolhapur, and Sangli report Green Nominal status. Risk deltas are negligible; environmental parameters remain within sta"
     }
   ],
-  "total_sweeps": 72,
-  "last_sweep_utc": "2026-12-18T21:37:48.682255+00:00"
+  "total_sweeps": 73,
+  "last_sweep_utc": "2026-12-19T03:57:22.140743+00:00"
 }
