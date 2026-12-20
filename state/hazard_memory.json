@@ -2,23 +2,13 @@
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
     "Satara (Koyna Basin)": 0.1,
-    "Mumbai Coastal": 1.9,
+    "Mumbai Coastal": 1.8,
     "Kolhapur (Panchganga)": 2.8,
-    "Ratnagiri Konkan": 3.8,
+    "Ratnagiri Konkan": 3.9,
     "Pune (Mutha Basin)": 0.2,
-    "Sangli (Krishna Basin)": 1.7
+    "Sangli (Krishna Basin)": 1.8
   },
   "seen_quake_ids": [
-    "pr71541678",
-    "us7000u6ia",
-    "aka2026yvibqb",
-    "us7000u6hu",
-    "pr2026350000",
-    "tx2026yrfaqo",
-    "aka2026yvctwk",
-    "pr71541653",
-    "us7000u6hb",
-    "us7000u6h6",
     "aka2026yuxedx",
     "us7000u6gw",
     "aka2026yuwpte",
@@ -208,16 +198,19 @@
     "us7000u7da",
     "us7000u7dd",
     "us7000u7d7",
-    "us7000u7dc"
+    "us7000u7dc",
+    "hv75087172",
+    "hv75087162",
+    "hv75087152",
+    "nc75481171",
+    "aka2026zdcjqd",
+    "aka2026zdazyx",
+    "us7000u7f6",
+    "aka2026zcyudo",
+    "us7000u7ep",
+    "aka2026zcofig"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-06T15:18:38.885476+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 4.1,
-      "new_quakes_detected": 16,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Mumbai Coastal (Risk: 4.1), Kolhapur (Risk: 3.6), and Ratnagiri (Risk: 3.0) remain within nominal baseline parameters. No significant preci"
-    },
     {
       "timestamp_utc": "2026-12-06T23:57:12.335839+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 4.1,
       "new_quakes_detected": 19,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Mumbai) report nominal status. Risk delta is negligible, with minimal wind gusts and baseline s"
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:52:10.261382+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 4.1,
+      "new_quakes_detected": 10,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Sangli) report stable conditions. Risk deltas remain marginal, ranging from 0.1 to 0.4.\n*   **S"
     }
   ],
-  "total_sweeps": 78,
-  "last_sweep_utc": "2026-12-20T11:40:44.962884+00:00"
+  "total_sweeps": 79,
+  "last_sweep_utc": "2026-12-20T16:52:10.261382+00:00"
 }
