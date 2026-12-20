@@ -2,19 +2,13 @@
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
     "Satara (Koyna Basin)": 0.1,
-    "Mumbai Coastal": 1.8,
-    "Kolhapur (Panchganga)": 2.8,
-    "Ratnagiri Konkan": 3.9,
+    "Mumbai Coastal": 1.7,
+    "Kolhapur (Panchganga)": 1.9,
+    "Ratnagiri Konkan": 3.4,
     "Pune (Mutha Basin)": 0.2,
-    "Sangli (Krishna Basin)": 1.8
+    "Sangli (Krishna Basin)": 1.3
   },
   "seen_quake_ids": [
-    "aka2026yuxedx",
-    "us7000u6gw",
-    "aka2026yuwpte",
-    "aka2026yuvlvc",
-    "us7000u6gr",
-    "pr71541638",
     "us7000u6gp",
     "aka2026yuulpz",
     "us7000u6gh",
@@ -208,16 +202,15 @@
     "us7000u7f6",
     "aka2026zcyudo",
     "us7000u7ep",
-    "aka2026zcofig"
+    "aka2026zcofig",
+    "aka2026zdpwzg",
+    "aka2026zdpctg",
+    "hv75087227",
+    "aka2026zdmtsv",
+    "aka2026zdlzkw",
+    "us7000u7f5"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-06T23:57:12.335839+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 3.3,
-      "new_quakes_detected": 22,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All regions (Kolhapur, Ratnagiri, Mumbai) report nominal status with minimal risk deltas. Soil moisture and discharge levels remain well wi"
-    },
     {
       "timestamp_utc": "2026-12-07T07:02:05.904179+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 4.1,
       "new_quakes_detected": 10,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Sangli) report stable conditions. Risk deltas remain marginal, ranging from 0.1 to 0.4.\n*   **S"
+    },
+    {
+      "timestamp_utc": "2026-12-20T21:07:48.938210+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 2.6,
+      "new_quakes_detected": 6,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All designated regions (Ratnagiri Konkan, Mumbai Coastal, Sangli) report GREEN NOMINAL status. Rainfall, discharge, and soil saturation lev"
     }
   ],
-  "total_sweeps": 79,
-  "last_sweep_utc": "2026-12-20T16:52:10.261382+00:00"
+  "total_sweeps": 80,
+  "last_sweep_utc": "2026-12-20T21:07:48.938210+00:00"
 }
