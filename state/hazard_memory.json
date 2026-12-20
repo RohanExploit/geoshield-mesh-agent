@@ -4,26 +4,11 @@
     "Satara (Koyna Basin)": 0.1,
     "Mumbai Coastal": 1.9,
     "Kolhapur (Panchganga)": 3.0,
-    "Ratnagiri Konkan": 3.8,
+    "Ratnagiri Konkan": 3.6,
     "Pune (Mutha Basin)": 0.2,
     "Sangli (Krishna Basin)": 1.8
   },
   "seen_quake_ids": [
-    "us7000u6e1",
-    "us7000u6dw",
-    "pr71541618",
-    "us7000u6dl",
-    "us7000u6dj",
-    "us7000u6e7",
-    "us7000u6ca",
-    "us7000u6bw",
-    "us7000u6bu",
-    "hv75085072",
-    "us7000u6br",
-    "us7000u6bq",
-    "us7000u6bi",
-    "aka2026ytsfso",
-    "aka2026ytqitw",
     "us7000u6b8",
     "us7000u6ay",
     "aka2026ytmikp",
@@ -208,16 +193,24 @@
     "us7000u7au",
     "us7000u7aj",
     "us7000u7ae",
-    "us7000u7ad"
+    "us7000u7ad",
+    "us7000u7d6",
+    "us7000u7ci",
+    "us7000u7cg",
+    "us7000u7cb",
+    "aka2026zbzjqm",
+    "us7000u7ca",
+    "us7000u7bx",
+    "hv75086972",
+    "us7000u7bu",
+    "pr2026353000",
+    "us7000u7bn",
+    "us7000u7bm",
+    "us7000u7bi",
+    "us7000u7bh",
+    "aka2026zbrxcc"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-05T19:54:38.285625+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 4.5,
-      "new_quakes_detected": 28,
-      "summary": "**GeoShield Dispatch Briefing**\n\n* **Top Zone Telemetry:** Mumbai Coastal currently reports the highest composite risk at 4.5 (delta +0.4), though it remains within GREEN NOMINAL thresholds. Ratnagiri"
-    },
     {
       "timestamp_utc": "2026-12-06T05:55:48.639856+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 3.4,
       "new_quakes_detected": 9,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Mumbai) report nominal status. Peak rainfall is zero across all zones, and wind speeds remain w"
+    },
+    {
+      "timestamp_utc": "2026-12-20T03:45:16.587628+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 3.3,
+      "new_quakes_detected": 15,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored sectors (Ratnagiri, Kolhapur, Sangli) report stable conditions. Composite risk scores are minimal, ranging from 1.9 to 3.3.\n*"
     }
   ],
-  "total_sweeps": 76,
-  "last_sweep_utc": "2026-12-19T20:54:35.535698+00:00"
+  "total_sweeps": 77,
+  "last_sweep_utc": "2026-12-20T03:45:16.587628+00:00"
 }
