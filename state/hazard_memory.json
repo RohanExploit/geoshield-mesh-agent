@@ -3,23 +3,12 @@
   "region_baselines": {
     "Satara (Koyna Basin)": 0.1,
     "Mumbai Coastal": 1.7,
-    "Kolhapur (Panchganga)": 1.5,
+    "Kolhapur (Panchganga)": 1.6,
     "Ratnagiri Konkan": 3.2,
     "Pune (Mutha Basin)": 0.2,
-    "Sangli (Krishna Basin)": 1.1
+    "Sangli (Krishna Basin)": 0.9
   },
   "seen_quake_ids": [
-    "aka2026ywecwu",
-    "aka2026ywcphc",
-    "aka2026ywbvah",
-    "aka2026ywbgin",
-    "aka2026ywaore",
-    "aka2026yvzsrm",
-    "us7000u6k3",
-    "aka2026yvxyib",
-    "aka2026ywuiwk",
-    "nc75479341",
-    "us7000u6qr",
     "us7000u6nv",
     "uw714149842",
     "us7000u6md",
@@ -208,16 +197,20 @@
     "pr2026354000",
     "us7000u7gl",
     "us7000u7fm",
-    "us7000u7fl"
+    "us7000u7fl",
+    "aka2026zewvbm",
+    "us7000u7lg",
+    "aka2026zemhzn",
+    "aka2026zekxnz",
+    "us7000u7kb",
+    "aka2026zeigur",
+    "aka2026zefxfz",
+    "us7000u7jd",
+    "aka2026zefuoc",
+    "us7000u7j0",
+    "us7000u7iy"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-08T01:19:58.328608+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 2.4,
-      "new_quakes_detected": 40,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All regions (Ratnagiri, Mumbai, Kolhapur) report baseline stability; composite risk scores are currently below nominal averages with no act"
-    },
     {
       "timestamp_utc": "2026-12-08T17:44:07.976396+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 2.7,
       "new_quakes_detected": 13,
       "summary": "**GeoShield Emergency Readiness Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri Konkan, Mumbai Coastal, Kolhapur) are currently stable with composite risk scores ranging from "
+    },
+    {
+      "timestamp_utc": "2026-12-21T14:21:18.928778+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 3.2,
+      "new_quakes_detected": 11,
+      "summary": "* **Top Zone Telemetry:** All monitored zones (Ratnagiri Konkan, Kolhapur Panchganga, Mumbai Coastal) report GREEN NOMINAL status. Zero rainfall recorded over 48 hours; peak wind gusts remain low (30."
     }
   ],
-  "total_sweeps": 81,
-  "last_sweep_utc": "2026-12-21T04:04:12.878737+00:00"
+  "total_sweeps": 82,
+  "last_sweep_utc": "2026-12-21T14:21:18.928778+00:00"
 }
