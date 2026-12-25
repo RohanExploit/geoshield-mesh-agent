@@ -1,29 +1,14 @@
 {
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
-    "Satara (Koyna Basin)": 0.1,
-    "Mumbai Coastal": 4.8,
-    "Kolhapur (Panchganga)": 1.2,
-    "Ratnagiri Konkan": 4.0,
-    "Pune (Mutha Basin)": 0.7,
+    "Satara (Koyna Basin)": 0.2,
+    "Mumbai Coastal": 5.0,
+    "Kolhapur (Panchganga)": 1.1,
+    "Ratnagiri Konkan": 4.4,
+    "Pune (Mutha Basin)": 1.0,
     "Sangli (Krishna Basin)": 1.7
   },
   "seen_quake_ids": [
-    "us7000u7eh",
-    "aka2026zcsyjg",
-    "aka2026zcscal",
-    "us7000u7ea",
-    "us7000u7e5",
-    "us7000u7e2",
-    "us7000u7ds",
-    "us7000u7dn",
-    "us7000u7df",
-    "us7000u7db",
-    "aka2026zchutl",
-    "us7000u7da",
-    "us7000u7dd",
-    "us7000u7d7",
-    "us7000u7dc",
     "hv75087172",
     "hv75087162",
     "hv75087152",
@@ -208,16 +193,24 @@
     "us7000u8ep",
     "us7000u8ek",
     "pr71542103",
-    "us7000u8dl"
+    "us7000u8dl",
+    "us7000u8gw",
+    "us7000u8gl",
+    "us7000u8fv",
+    "aka2026zlxfyq",
+    "us7000u8fm",
+    "aka2026zlwqil",
+    "aka2026zlughb",
+    "pr71542148",
+    "pr71542143",
+    "pr71542128",
+    "pr71542118",
+    "aka2026zlpyqj",
+    "aka2026zlalju",
+    "aka2026zksfaz",
+    "aka2026zkolzg"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-16T01:56:13.546509+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 4.3,
-      "new_quakes_detected": 40,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Mumbai, Ratnagiri, and Pune report Green Nominal status. Risk deltas remain stable; Mumbai shows a slight decrease (-0.4), while Pune refle"
-    },
     {
       "timestamp_utc": "2026-12-16T16:43:52.159194+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 6.8,
       "new_quakes_detected": 6,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All designated regions (Mumbai Coastal, Ratnagiri Konkan, Sangli) are currently stable with composite risk scores ranging from 2.1 to 6.8. "
+    },
+    {
+      "timestamp_utc": "2026-12-25T13:06:23.789301+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 5.3,
+      "new_quakes_detected": 15,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Mumbai Coastal (5.3), Ratnagiri Konkan (5.2), and Sangli (1.6) composite risk indices remain within nominal thresholds. All regions are cur"
     }
   ],
-  "total_sweeps": 92,
-  "last_sweep_utc": "2026-12-25T04:44:55.948419+00:00"
+  "total_sweeps": 93,
+  "last_sweep_utc": "2026-12-25T13:06:23.789301+00:00"
 }
