@@ -1,23 +1,14 @@
 {
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
-    "Satara (Koyna Basin)": 1.8,
-    "Mumbai Coastal": 4.9,
-    "Kolhapur (Panchganga)": 2.4,
-    "Ratnagiri Konkan": 4.5,
-    "Pune (Mutha Basin)": 2.3,
-    "Sangli (Krishna Basin)": 2.8
+    "Satara (Koyna Basin)": 1.7,
+    "Mumbai Coastal": 5.7,
+    "Kolhapur (Panchganga)": 2.1,
+    "Ratnagiri Konkan": 5.7,
+    "Pune (Mutha Basin)": 3.3,
+    "Sangli (Krishna Basin)": 2.3
   },
   "seen_quake_ids": [
-    "aka2026zemhzn",
-    "aka2026zekxnz",
-    "us7000u7kb",
-    "aka2026zeigur",
-    "aka2026zefxfz",
-    "us7000u7jd",
-    "aka2026zefuoc",
-    "us7000u7j0",
-    "us7000u7iy",
     "pr71542028",
     "aka2026zfnfvl",
     "aka2026zfmdmd",
@@ -208,16 +199,18 @@
     "aka2026zmioau",
     "us7000u8jk",
     "aka2026zmdyjy",
-    "aka2026zlzxlu"
+    "aka2026zlzxlu",
+    "us7000u8le",
+    "aka2026zniamh",
+    "us7000u8lg",
+    "us7000u8l8",
+    "us7000u8l6",
+    "aka2026znhbgn",
+    "us7000u8l1",
+    "aka2026zmzzje",
+    "us7000u8k5"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-16T23:46:20.874678+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 4.5,
-      "new_quakes_detected": 15,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Mumbai Coastal (4.5), Ratnagiri Konkan (2.9), and Pune Mutha Basin (0.9) all report within baseline parameters. No anomalous spikes detecte"
-    },
     {
       "timestamp_utc": "2026-12-17T04:44:42.502728+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 4.7,
       "new_quakes_detected": 31,
       "summary": "**GeoShield Dispatch Briefing**\n\n* **Top Zone Telemetry:** Satara, Kolhapur, and Sangli show elevated composite risk (4.7) despite nominal status. Current soil moisture is stable at 0.28 with low disc"
+    },
+    {
+      "timestamp_utc": "2026-12-26T04:43:28.193560+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 8.0,
+      "new_quakes_detected": 9,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Ratnagiri, Mumbai, and Pune report composite risk indices ranging from 5.3 to 8.0, primarily driven by moderate risk deltas. All systems ar"
     }
   ],
-  "total_sweeps": 94,
-  "last_sweep_utc": "2026-12-25T22:30:05.294767+00:00"
+  "total_sweeps": 95,
+  "last_sweep_utc": "2026-12-26T04:43:28.193560+00:00"
 }
