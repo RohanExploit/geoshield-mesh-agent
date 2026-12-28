@@ -1,34 +1,14 @@
 {
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
-    "Satara (Koyna Basin)": 2.1,
-    "Mumbai Coastal": 6.7,
-    "Kolhapur (Panchganga)": 2.6,
-    "Ratnagiri Konkan": 6.3,
-    "Pune (Mutha Basin)": 4.6,
-    "Sangli (Krishna Basin)": 2.6
+    "Satara (Koyna Basin)": 1.4,
+    "Mumbai Coastal": 6.2,
+    "Kolhapur (Panchganga)": 2.1,
+    "Ratnagiri Konkan": 5.4,
+    "Pune (Mutha Basin)": 3.1,
+    "Sangli (Krishna Basin)": 2.2
   },
   "seen_quake_ids": [
-    "nc75482731",
-    "aka2026ziesxi",
-    "us7000u81e",
-    "nc75482696",
-    "aka2026zhzerx",
-    "aka2026zhyvtu",
-    "us7000u804",
-    "us7000u7zv",
-    "us7000u87a",
-    "us7000u86p",
-    "aka2026zjdoxo",
-    "ci41379551",
-    "us7000u85u",
-    "us7000u85e",
-    "aka2026zjaoym",
-    "ci41379495",
-    "hv75088497",
-    "aka2026ziwzbp",
-    "aka2026ziwihb",
-    "us7000u863",
     "us7000u83r",
     "us7000u83i",
     "us7000u837",
@@ -208,16 +188,29 @@
     "us7000u8tp",
     "aka2026zpmoqs",
     "aka2026zpkqau",
-    "aka2026zozmxk"
+    "aka2026zozmxk",
+    "aka2026zqzsdq",
+    "us7000u8yg",
+    "us7000u8yc",
+    "us7000u8y8",
+    "us7000u8y2",
+    "aka2026zqwgod",
+    "aka2026zqvfaj",
+    "aka2026zquzse",
+    "us7000u8xk",
+    "nc75484906",
+    "aka2026zquint",
+    "nc75484881",
+    "pr71542343",
+    "us7000u8ww",
+    "us7000u8wt",
+    "us7000u8wr",
+    "us7000u8wm",
+    "us7000u8wl",
+    "us7000u8wk",
+    "aka2026zqjibs"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-18T17:39:03.996437+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 2.6,
-      "new_quakes_detected": 14,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All designated zones\u2014Ratnagiri, Kolhapur, and Sangli\u2014remain at GREEN/NOMINAL status. Regional composite risk metrics are below baseline, wi"
-    },
     {
       "timestamp_utc": "2026-12-18T21:37:48.682255+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 4.7,
       "new_quakes_detected": 15,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Satara, Kolhapur, and Sangli regions report stable conditions with a composite risk score of 4.7. All zones are currently categorized under"
+    },
+    {
+      "timestamp_utc": "2026-12-28T04:55:26.183638+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 5.3,
+      "new_quakes_detected": 20,
+      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Mumbai, Ratnagiri, and Sangli report stable conditions. All regions remain within Green Nominal thresholds with negligible precipitation an"
     }
   ],
-  "total_sweeps": 100,
-  "last_sweep_utc": "2026-12-27T21:54:33.907677+00:00"
+  "total_sweeps": 101,
+  "last_sweep_utc": "2026-12-28T04:55:26.183638+00:00"
 }
