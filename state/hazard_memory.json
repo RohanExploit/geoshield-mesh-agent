@@ -1,23 +1,14 @@
 {
   "agent_name": "GeoShield Dispatch Commander",
   "region_baselines": {
-    "Satara (Koyna Basin)": 0.7,
-    "Mumbai Coastal": 2.4,
-    "Kolhapur (Panchganga)": 2.9,
+    "Satara (Koyna Basin)": 0.8,
+    "Mumbai Coastal": 2.6,
+    "Kolhapur (Panchganga)": 3.5,
     "Ratnagiri Konkan": 3.8,
-    "Pune (Mutha Basin)": 0.8,
-    "Sangli (Krishna Basin)": 2.7
+    "Pune (Mutha Basin)": 1.1,
+    "Sangli (Krishna Basin)": 3.2
   },
   "seen_quake_ids": [
-    "us7000u8ly",
-    "tx2026zjfckl",
-    "tx2026zindvq",
-    "us7000u8pf",
-    "us7000u8p5",
-    "aka2026zoisun",
-    "pr71542243",
-    "aka2026zohcqp",
-    "us7000u8nl",
     "nc75484381",
     "nc75484541",
     "us7000u8rs",
@@ -208,16 +199,18 @@
     "us7000u9ds",
     "us7000u9da",
     "us7000u9d9",
-    "us7000u9dr"
+    "us7000u9dr",
+    "ci41382367",
+    "pr71542618",
+    "nc75486026",
+    "us7000u9hv",
+    "us7000u9hu",
+    "aka2026zwjsxw",
+    "us7000u9hn",
+    "hv75091952",
+    "us7000u9hi"
   ],
   "dispatch_history": [
-    {
-      "timestamp_utc": "2026-12-20T16:52:10.261382+00:00",
-      "alert_level": "GREEN NOMINAL",
-      "peak_risk": 4.1,
-      "new_quakes_detected": 10,
-      "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** All monitored regions (Ratnagiri, Kolhapur, Sangli) report stable conditions. Risk deltas remain marginal, ranging from 0.1 to 0.4.\n*   **S"
-    },
     {
       "timestamp_utc": "2026-12-20T21:07:48.938210+00:00",
       "alert_level": "GREEN NOMINAL",
@@ -420,8 +413,15 @@
       "peak_risk": 4.7,
       "new_quakes_detected": 37,
       "summary": "**GeoShield Dispatch Briefing**\n\n*   **Top Zone Telemetry:** Kolhapur, Sangli, and Ratnagiri are currently stable. All meteorological and hydrological parameters remain within nominal baseline thresho"
+    },
+    {
+      "timestamp_utc": "2026-12-31T05:06:40.633250+00:00",
+      "alert_level": "GREEN NOMINAL",
+      "peak_risk": 4.7,
+      "new_quakes_detected": 9,
+      "summary": "**GeoShield Dispatch Briefing**\n\n* **Top Zone Telemetry:** Kolhapur, Sangli, and Ratnagiri are currently reporting GREEN NOMINAL status. All meteorological and hydrological indicators remain within ba"
     }
   ],
-  "total_sweeps": 108,
-  "last_sweep_utc": "2026-12-30T23:17:43.430966+00:00"
+  "total_sweeps": 109,
+  "last_sweep_utc": "2026-12-31T05:06:40.633250+00:00"
 }
